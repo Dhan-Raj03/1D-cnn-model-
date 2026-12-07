@@ -34,7 +34,16 @@ To run this code:
 - `1D-model.ipynb`: The main Jupyter Notebook containing the data preprocessing, model building, training loop, and evaluation (confusion matrix and classification report).
 - `.gitignore`: Setup to prevent Python cache, datasets, and model weights from being uploaded.
 
-# Result images 
-<img width="419" height="315" alt="Screenshot 2026-12-07 111813" src="https://github.com/user-attachments/assets/6967cfb3-d153-4fe0-8882-509af8e6a3d5" />
-<img width="559" height="592" alt="Screenshot 2026-12-07 111804" src="https://github.com/user-attachments/assets/54c8bc61-0274-4eae-b17b-b918ce7a1746" />
+### Confusion Matrix Analysis
+<img width="559" height="592" alt="Screenshot 2026-12-07 111804" src="https://github.com/user-attachments/assets/62481e52-53cc-474c-9bcd-3579ef365bc2" />
 
+Looking at the confusion matrix, we can see that the model performs exceptionally well on Class 0 (Normal) and Class 4, with near-perfect accuracy (1.00 and 0.99). 
+
+However, the dataset is highly imbalanced. The model struggles a bit more with the minority classes. For example, it misclassifies 23% of Class 1 as Class 0, and 25% of Class 3 as Class 0. This tells me the model often defaults to predicting the majority class when it is unsure. In the future, I could fix this by using class weights or data augmentation for the minority classes.
+
+### Training vs Validation Accuracy
+<img width="419" height="315" alt="Screenshot 2026-12-07 111813" src="https://github.com/user-attachments/assets/1cc67b7a-99ea-4637-9c9c-fab5f29e20bc" />
+
+This graph shows how the model learned over 15 epochs. 
+
+The validation accuracy (orange line) jumps up significantly by epoch 2 and then stabilizes around 98.5%. The training accuracy (blue line) climbs steadily towards 99.5%. You can see a slight gap forming between the two lines towards the end. This indicates a small amount of overfitting, but the Dropout layer and Batch Normalization kept it from diverging completely. The model generalizes well to unseen data.
