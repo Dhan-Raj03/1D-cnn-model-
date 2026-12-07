@@ -36,5 +36,5 @@ To run this code:
 
 # Result images 
 <img width="419" height="315" alt="Screenshot 2026-12-07 111813" src="https://github.com/user-attachments/assets/6967cfb3-d153-4fe0-8882-509af8e6a3d5" />
-<img width="419" height="315" alt="Screenshot 2026-12-07 111813" src="https://github.com/user-attachments/assets/278b284b-3f98-403d-976e-b1ffab3a3951" />
+<img width="559" height="592" alt="Screenshot 2026-12-07 111804" src="https://github.com/user-attachments/assets/54c8bc61-0274-4eae-b17b-b918ce7a1746" />
 
