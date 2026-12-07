@@ -1,7 +1,6 @@
 # ECG Arrhythmia Detection using 1D CNN
 
-This repository contains a machine learning project I built . The goal was to take raw ECG (electrocardiogram) signals and classify them into 5 different heartbeat categories (Normal, Supraventricular, Ventricular, Fusion, and Unknown). 
-(its a vibe code project)
+This repository contains a machine learning project I built(its a vibe code project) . The goal was to take raw ECG (electrocardiogram) signals and classify them into 5 different heartbeat categories (Normal, Supraventricular, Ventricular, Fusion, and Unknown). 
 I used a 1D Convolutional Neural Network (CNN) because it is highly effective at finding patterns in time-series data like heartbeat signals.
 
 ## The Model Architecture
