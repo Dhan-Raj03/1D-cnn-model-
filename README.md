@@ -22,7 +22,6 @@ However, looking at the classification report, the dataset is highly imbalanced.
 
 ## Dataset Setup (Important)
 Because the dataset is around 450MB, I did not upload the CSV files to this repository. GitHub limits file sizes, and it is better practice to keep large data out of version control.
-link for the date set is here (https://www.kaggle.com/datasets/protobioengineering/mit-bih-arrhythmia-database-modern-2023)
 
 To run this code:
 1. Download the MIT-BIH Arrhythmia Dataset from Kaggle: https://www.kaggle.com/datasets/shayanfazeli/heartbeat
